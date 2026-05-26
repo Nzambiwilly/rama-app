@@ -1,24 +1,36 @@
-import logo from './logo.svg';
+
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import './App.css';
+import FormulaireMembre from './FormulaireMembre';
+import Dashboard from './Dashboard';
+import Login from './Login';
+import PrivateRoute from './PrivateRoute';
+import Setup from './Setup';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        {/* Page publique — formulaire membres */}
+        <Route path="/" element={<FormulaireMembre />} />
+
+        {/* Configuration initiale — premier admin */}
+        <Route path="/setup" element={<Setup />} />
+
+        {/* Page de connexion admin */}
+        <Route path="/login" element={<Login />} />
+
+        {/* Dashboard protégé — nécessite d'être connecté */}
+        <Route
+          path="/dashboard"
+          element={
+            <PrivateRoute>
+              <Dashboard />
+            </PrivateRoute>
+          }
+        />
+      </Routes>
+    </BrowserRouter>
   );
 }
 

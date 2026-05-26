@@ -1,0 +1,86 @@
+
+.form-membre {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 28px 28px 20px 28px;
+  background: linear-gradient(135deg, #e3f0ff 0%, #f9f9f9 100%);
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(45,108,223,0.10);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  border: 2px solid #2d6cdf22;
+}
+
+.form-logo-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 4px;
+}
+
+.form-logo {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  border-radius: 50%;
+  border: 3px solid #2d6cdf33;
+  box-shadow: 0 2px 12px rgba(45,108,223,0.15);
+  background: white;
+  padding: 6px;
+}
+
+.form-membre h2 {
+  text-align: center;
+  margin-bottom: 18px;
+  color: #2d6cdf;
+  font-size: 1.35rem;
+  letter-spacing: 0.5px;
+}
+
+.form-membre label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 500;
+  color: #1b4fa0;
+  font-size: 1rem;
+}
+
+.form-membre input, .form-membre select {
+  margin-top: 4px;
+  padding: 10px;
+  border: 1.5px solid #b3c6e6;
+  border-radius: 6px;
+  background: #f4f8ff;
+  font-size: 1rem;
+  transition: border 0.2s;
+}
+.form-membre input:focus, .form-membre select:focus {
+  border: 1.5px solid #2d6cdf;
+  outline: none;
+}
+
+.form-membre button {
+  background: linear-gradient(90deg, #2d6cdf 60%, #1b4fa0 100%);
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 1.08rem;
+  cursor: pointer;
+  margin-top: 16px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px #2d6cdf22;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.form-membre button:hover {
+  background: linear-gradient(90deg, #1b4fa0 60%, #2d6cdf 100%);
+  box-shadow: 0 4px 16px #2d6cdf33;
+}
+
+.form-success {
+  text-align: center;
+  color: #1b4fa0;
+  font-size: 1.25rem;
+  margin-top: 44px;
+  font-weight: 600;
+}
